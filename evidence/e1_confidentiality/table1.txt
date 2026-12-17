@@ -1,0 +1,4 @@
+e1-radio.txt                 72       10        0       72        0
+e1-mirror.txt                68       10        0       68        0
+e1-gateway.txt               34        5        0       34        0
+gateway decrypted: udp=5 tls=5

@@ -1,0 +1,13 @@
+5c29ea45-2b41-4daa-8e36-adc61dfa6e55
+_uuid               : 5c29ea45-2b41-4daa-8e36-adc61dfa6e55
+external_ids        : {}
+filter              : []
+name                : sdwn-monitor
+output_port         : a537352c-b1de-42db-8fce-0dbac03581c2
+output_vlan         : []
+select_all          : false
+select_dst_port     : []
+select_src_port     : [525821ab-043b-4170-8e47-c0fbd58c2059]
+select_vlan         : []
+snaplen             : []
+statistics          : {}

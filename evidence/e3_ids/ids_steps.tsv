@@ -1,0 +1,10 @@
+step	sent	mirror_pkts_to_gw	mirror_syn_to_gw	mirror_payload_pkts	1000004	1000040	1000041	1000045	1000042	1000043	1000044
+s1_udp_burst	UDP 70 readings @15ms 85C (Lab3 4.7)	140	0	140	0	115	0	0	0	140	0
+s2_udp_normal	UDP 5 readings @0.4s 24C sta3	10	0	10	0	0	0	0	0	0	0
+s3_tls_burst	TLS 70 readings @15ms 85C, 1 session	162	2	148	0	0	137	128	0	0	0
+s4_tls_normal	TLS 5 readings @0.4s 24C sta3	32	2	16	0	0	5	0	0	0	0
+s5_tls_20_one	TLS 20 readings @20ms, 1 session	62	2	48	0	0	37	28	0	0	0
+s6_tls_8_conn	TLS 8 sessions x 1 reading	182	16	66	0	0	157	46	11	0	0
+s7_udp_95	UDP 3 readings 95C	6	0	6	0	0	0	0	0	0	0
+s8_udp_8_5	UDP 3 readings 8.5C	6	0	6	0	0	0	0	0	6	0
+s9_tls_85_slow	TLS 3 readings 85C @0.4s	28	2	12	0	0	3	0	0	0	0

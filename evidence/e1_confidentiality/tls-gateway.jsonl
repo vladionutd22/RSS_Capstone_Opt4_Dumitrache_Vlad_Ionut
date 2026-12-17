@@ -1,0 +1,6 @@
+{"application_anomaly": false, "device": "RSS_OPT4_TLS_SECRET", "latency_ms": 1.298, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523325.863046, "wire_bytes": 90}
+{"application_anomaly": false, "device": "RSS_OPT4_TLS_SECRET", "latency_ms": 3.251, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523326.265206, "wire_bytes": 90}
+{"application_anomaly": false, "device": "RSS_OPT4_TLS_SECRET", "latency_ms": 3.377, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523326.666014, "wire_bytes": 90}
+{"application_anomaly": false, "device": "RSS_OPT4_TLS_SECRET", "latency_ms": 1.582, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523327.064898, "wire_bytes": 90}
+{"application_anomaly": false, "device": "RSS_OPT4_TLS_SECRET", "latency_ms": 1.463, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523327.465191, "wire_bytes": 90}
+{"error": "tls: ConnectionResetError: [Errno 104] Connection reset by peer", "src_ip": "10.0.0.1", "ts": 1797523327.867121}

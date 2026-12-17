@@ -1,0 +1,4 @@
+
+===== MININET-WIFI> sta1 python3 /opt/rss-capstone-opt4/scripts/tls_sensor.py --device sensor-A --count 10 --interval 0.4 --temp 22 --tls-max 1.2  [16:17:24.822Z]
+TLS_VERIFIED=True TLS_VERSION=TLSv1.2 TLS_CIPHER=ECDHE-RSA-AES256-GCM-SHA384
+SENT 10 TLS telemetry readings from sensor-A to 10.0.0.2:8883

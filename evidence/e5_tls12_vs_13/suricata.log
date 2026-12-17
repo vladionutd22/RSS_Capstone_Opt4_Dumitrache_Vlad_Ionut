@@ -1,0 +1,8 @@
+i: suricata: This is Suricata version 8.0.3 RELEASE running in SYSTEM mode
+W: detect: rule 1000001: SYN-only to port(s) 22:22 w/o direction specified, disabling for toclient direction
+W: detect: rule 1000042: SYN-only to port(s) 8883:8883 w/o direction specified, disabling for toclient direction
+W: detect: rule 1000002: SYN-only to port(s) 0:21 w/o direction specified, disabling for toclient direction
+i: mpm-hs: Rule group caching - loaded: 2 newly cached: 0 total cacheable: 2
+i: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+i: suricata: Signal Received.  Stopping engine.
+i: device: mon-ids: packets: 199, drops: 0 (0.00%), invalid chksum: 0

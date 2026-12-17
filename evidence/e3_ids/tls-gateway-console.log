@@ -1,0 +1,13 @@
+TLS GATEWAY READY on 10.0.0.2:8883
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 1.415, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.517306, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 1.376, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.532414, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 16.4, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.562738, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 15.128, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.576803, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 1.32, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.578521, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 17.304, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.609728, "wire_bytes": 79}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 17.246, "seq": 20, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524092.825822, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 16.821, "seq": 40, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524093.133303, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 16.425, "seq": 60, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797524093.443863, "wire_bytes": 80}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 22.071, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524118.247887, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.028, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524129.967571, "wire_bytes": 79}
+TLS GATEWAY STOPPED

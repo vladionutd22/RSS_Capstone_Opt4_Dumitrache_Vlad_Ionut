@@ -1,0 +1,3 @@
+version  reading_sizes    handshake_segments     cert_name_lines cipher (sensor output)
+1.2      [108]            [191,93]               6              TLS_VERSION=TLSv1.2 TLS_CIPHER=ECDHE-RSA-AES256-GCM-SHA384
+1.3      [100,101,102]    [1448,85,80]           0              TLS_VERSION=TLSv1.3 TLS_CIPHER=TLS_AES_256_GCM_SHA384

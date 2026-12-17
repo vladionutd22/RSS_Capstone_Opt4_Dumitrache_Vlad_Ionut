@@ -1,0 +1,9 @@
+TLS GATEWAY READY on 10.0.0.2:8883
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.403, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524244.996825, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.113, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524245.397851, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.36, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524245.798596, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.752, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524246.198438, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.538, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524246.599627, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.856, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524247.000423, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.705, "seq": 10, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524258.807337, "wire_bytes": 80}
+TLS GATEWAY STOPPED

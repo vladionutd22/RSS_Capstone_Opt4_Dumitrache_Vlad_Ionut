@@ -1,0 +1,8 @@
+INFO:sdwn_learning:SDWN teaching forwarder loaded (single radio only)
+WARNING:version:POX requires one of the following versions of Python: 3.6 3.7 3.8 3.9
+WARNING:version:You're running Python 3.14.
+WARNING:version:If you run into problems, try using a supported version.
+INFO:core:POX 0.7.0 (gar) is up.
+INFO:openflow.of_01:[00-00-00-00-00-01 2] connected
+INFO:sdwn_learning:SDWN lab switch connected: 1
+INFO:openflow.of_01:[00-00-00-00-00-01 2] closed

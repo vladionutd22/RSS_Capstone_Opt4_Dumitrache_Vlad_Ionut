@@ -1,0 +1,23 @@
+TLS GATEWAY READY on 10.0.0.2:8883
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.041, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523464.935578, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.427, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523465.335671, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 3.142, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523465.7377, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.484, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523466.137675, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.162, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523466.537732, "wire_bytes": 78}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.528, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523466.937561, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 4.032, "seq": 20, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523472.547831, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 3.839, "seq": 19, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523487.42721, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 2.912, "seq": 18, "src_ip": "10.0.0.1", "temp_c": 104.5, "tls_version": "TLSv1.3", "ts": 1797523502.293701, "wire_bytes": 81}
+{"application_anomaly": false, "device": "sensor-B", "latency_ms": 4.245, "seq": 17, "src_ip": "10.0.0.3", "temp_c": 24.0, "tls_version": "TLSv1.3", "ts": 1797523517.162099, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 17.577, "seq": 16, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523526.27488, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 17.257, "seq": 36, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523526.583051, "wire_bytes": 80}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 16.831, "seq": 56, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523526.890928, "wire_bytes": 80}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 3.781, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797523535.97089, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 2.346, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523550.835124, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 2.35, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 104.5, "tls_version": "TLSv1.3", "ts": 1797523565.700194, "wire_bytes": 128}
+{"application_anomaly": false, "device": "sensor-B", "latency_ms": 2.282, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 24.0, "tls_version": "TLSv1.3", "ts": 1797523580.570585, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 7.638, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523595.44787, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 17.561, "seq": 21, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523595.765218, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 18.416, "seq": 41, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523596.074756, "wire_bytes": 128}
+{"application_anomaly": true, "device": "sensor-A", "latency_ms": 18.131, "seq": 61, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls_version": "TLSv1.3", "ts": 1797523596.386901, "wire_bytes": 128}
+TLS GATEWAY STOPPED

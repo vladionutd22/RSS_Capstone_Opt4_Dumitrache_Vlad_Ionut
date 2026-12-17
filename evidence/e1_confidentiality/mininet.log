@@ -1,0 +1,16 @@
+*** Connecting to wmediumd server /var/run/wmediumd.sock
+*** Starting CLI:
+mininet-wifi> exit
+*** Stopping 1 controllers
+c0 
+*** Stopping 4 links
+....
+*** Stopping switches/access points
+ap1 
+*** Stopping nodes
+sta1 sta2 sta3 
+
+*** Removing WiFi module and Configurations
+*** Killing mac80211_hwsim
+
+*** Done

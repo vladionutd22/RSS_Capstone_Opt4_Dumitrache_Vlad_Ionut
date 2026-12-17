@@ -1,0 +1,5 @@
+{"application_anomaly": false, "device": "RSS_OPT4_PLAIN_CTRL", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797523323.791}
+{"application_anomaly": false, "device": "RSS_OPT4_PLAIN_CTRL", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797523324.193}
+{"application_anomaly": false, "device": "RSS_OPT4_PLAIN_CTRL", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797523324.592}
+{"application_anomaly": false, "device": "RSS_OPT4_PLAIN_CTRL", "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797523324.993}
+{"application_anomaly": false, "device": "RSS_OPT4_PLAIN_CTRL", "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797523325.393}

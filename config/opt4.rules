@@ -1,0 +1,31 @@
+# Option 4 rules. Loaded TOGETHER with the unchanged course file
+# /opt/sdwn-lab/config/suricata.rules (SIDs 1000001, 1000002, 1000004).
+# All traffic here is lab-only: 10.0.0.0/24, gateway 10.0.0.2.
+
+# --- Baseline fix ---------------------------------------------------------------
+# Course SID 1000004 has only addresses, ports and detection_filter, so Suricata
+# classifies it IP-ONLY (suricata --engine-analysis: "type":"ip_only") and checks it
+# once per flow direction, not per packet: the 25-packet counter never fills and the
+# Lab 3 step 4.7 burst raises nothing. flow:to_server makes it a per-packet rule.
+alert udp 10.0.0.0/24 any -> 10.0.0.2 56830 (msg:"OPT4 UDP telemetry burst (1000004 per-packet)"; flow:to_server; detection_filter:track by_src,count 25,seconds 2; classtype:attempted-dos; sid:1000040; rev:1;)
+
+# --- Task 4a: rate rules for the TLS telemetry port 8883 -----------------------
+# PACKET rate: every TCP segment sensor -> gateway on 8883 (handshake, data
+# records and pure ACKs all count). Same threshold shape as SID 1000004.
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 8883 (msg:"OPT4 TLS telemetry packet burst"; flow:to_server; detection_filter:track by_src,count 25,seconds 2; classtype:attempted-dos; sid:1000041; rev:1;)
+
+# CONNECTION rate: only SYNs, i.e. new TLS sessions. A sensor that keeps one
+# session open never reaches this, however many readings it sends.
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 8883 (msg:"OPT4 TLS connection burst"; flags:S; flow:stateless; detection_filter:track by_src,count 5,seconds 10; classtype:attempted-dos; sid:1000042; rev:1;)
+
+# DATA-SEGMENT rate (tuned 1000041): only segments with PSH, i.e. TLS records, so
+# the SYN/ACK-only packets of a new session no longer count. A healthy sensor at
+# 0.4 s sends <= 5 readings + 3 handshake records per 2 s; the mirror shows each
+# twice (<= 16), so 20 leaves headroom; the 15 ms burst gives ~130 per 2 s.
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 8883 (msg:"OPT4 TLS telemetry record burst"; flow:to_server; flags:+P; detection_filter:track by_src,count 20,seconds 2; classtype:attempted-dos; sid:1000045; rev:1;)
+
+# --- Task 4b: payload rule on the JSON reading -----------------------------------
+# Matches  "temp_c": 8   i.e. a reading of 80-89 C in json.dumps() format.
+# |22| = double quote, |3A| = colon, |20| = space.
+alert udp 10.0.0.0/24 any -> 10.0.0.2 56830 (msg:"OPT4 JSON reading 80-89C (UDP)"; content:"|22|temp_c|22 3A 20|8"; classtype:policy-violation; sid:1000043; rev:1;)
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 8883 (msg:"OPT4 JSON reading 80-89C (TLS port)"; flow:to_server; content:"|22|temp_c|22 3A 20|8"; classtype:policy-violation; sid:1000044; rev:1;)

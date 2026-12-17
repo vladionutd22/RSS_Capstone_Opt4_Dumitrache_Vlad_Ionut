@@ -1,0 +1,21 @@
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.403, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524244.996825, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.113, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524245.397851, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.36, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524245.798596, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.752, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524246.198438, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.538, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524246.599627, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.856, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524247.000423, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.972, "seq": 7, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524247.401223, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 4.41, "seq": 8, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524247.803228, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.813, "seq": 9, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524248.202249, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.275, "seq": 10, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.2", "ts": 1797524248.602295, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.116, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524255.201622, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.259, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524255.60197, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.953, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524256.003173, "wire_bytes": 78}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.806, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524256.403904, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.314, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524256.804454, "wire_bytes": 78}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.881, "seq": 6, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524257.205479, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 3.026, "seq": 7, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524257.60612, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 1.841, "seq": 8, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524258.005498, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 3.715, "seq": 9, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524258.407743, "wire_bytes": 79}
+{"application_anomaly": false, "device": "sensor-A", "latency_ms": 2.705, "seq": 10, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls_version": "TLSv1.3", "ts": 1797524258.807337, "wire_bytes": 80}
+{"error": "tls: ConnectionResetError: [Errno 104] Connection reset by peer", "src_ip": "10.0.0.1", "ts": 1797524259.208959}
